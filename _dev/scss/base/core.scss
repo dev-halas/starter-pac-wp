@@ -1,0 +1,59 @@
+@use "mixins.scss";
+@use "values.scss";
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 10vh;
+}
+
+body {
+    background-color: values.$purpleDark;
+    color: values.$purpleVeryLight;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-display: swap;
+    font-size: clamp(16px, 1vw, 18px);
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 200svh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+h4 {
+    font-size: 1.4rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.5;
+}
+
+
+.container {
+    width: min(90vw, 1360px);
+    margin: 0 auto;
+    position: relative;
+}
+
+
+
